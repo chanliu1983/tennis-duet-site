@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tennis Duet — Doubles on court. A duet off it.</title>
+  <meta name="description" content="Tennis Duet is a 2v2 campus tennis, club and music game for iPhone and iPad. Drag to aim the arc, time the swing, lead a four-member university club through seasons and a branching story, and share four-lane piano duets.">
+  <meta name="theme-color" content="#0e1630">
+  <link rel="canonical" href="https://chanliu1983.github.io/tennis-duet-site/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tennis Duet">
+  <meta property="og:title" content="Tennis Duet — Doubles on court. A duet off it.">
+  <meta property="og:description" content="One-drag arc shots, elemental racket specials, a four-member university club to build, a branching story with all-ages romance, and ten piano duet stages.">
+  <meta property="og:url" content="https://chanliu1983.github.io/tennis-duet-site/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta property="og:image" content="https://chanliu1983.github.io/tennis-duet-site/assets/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tennis Duet key art: four university tennis club members on a sakura court.">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tennis Duet — Doubles on court. A duet off it.">
+  <meta name="twitter:description" content="One-drag arc shots, elemental specials, club bonds, a branching story and piano duets on iPhone and iPad.">
+  <meta name="twitter:image" content="https://chanliu1983.github.io/tennis-duet-site/assets/og-cover.jpg">
+
+  <link rel="icon" href="assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Tennis Duet",
+    "alternateName": "校园网球恋曲",
+    "genre": ["Sports", "Simulation", "Rhythm", "Visual Novel"],
+    "operatingSystem": "iOS",
+    "applicationCategory": "GameApplication",
+    "description": "2v2 campus doubles tennis, club building, branching story and four-lane piano duets.",
+    "inLanguage": ["en", "zh-CN"],
+    "isAccessibleForFree": true,
+    "publisher": { "@type": "Organization", "name": "Tactic Master" }
+  }
+  </script>
+  <style>
+    :root {
+      color-scheme: dark;
+      --navy: #0e1630;
+      --navy-light: #171f47;
+      --gold: #fad680;
+      --gold-deep: #d8a84e;
+      --cream: #fff0cc;
+      --pink: #ff99bd;
+      --pink-deep: #e0475b;
+      --line: rgba(250, 214, 128, 0.26);
+      --muted: #d8cfba;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--cream); background: radial-gradient(circle at 80% -10%, #2b3568, var(--navy) 52%), var(--navy); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Segoe UI", sans-serif; }
+    a { color: var(--gold); }
+    img { max-width: 100%; }
+    .wrap { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+    header.site { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(14px); background: rgba(14, 22, 48, 0.86); border-bottom: 1px solid var(--line); }
+    .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 12px; padding-bottom: 12px; flex-wrap: wrap; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: 0.04em; color: #fff; text-decoration: none; font-size: 18px; }
+    .brand .dot { width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #e9ff8a, #9dcc24); box-shadow: 0 0 0 3px rgba(250, 214, 128, 0.25); }
+    .navlinks { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+    .navlinks a { color: var(--cream); text-decoration: none; font-size: 14px; opacity: 0.92; }
+    .navlinks a:hover { color: var(--gold); opacity: 1; }
+    button.lang { font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; color: var(--navy); background: linear-gradient(180deg, #ffe5a3, var(--gold)); border: 0; padding: 7px 15px; border-radius: 999px; box-shadow: 0 4px 14px rgba(250, 214, 128, 0.2); }
+    .hero { position: relative; margin-top: 26px; border-radius: 24px; overflow: hidden; border: 1px solid var(--line); background: #0b1228; box-shadow: 0 28px 70px rgba(0, 0, 0, 0.42); }
+    .hero img { display: block; width: 100%; height: auto; }
+    .hero-copy { padding: 32px 34px 30px; background: linear-gradient(180deg, rgba(23, 31, 71, 0.96), rgba(14, 22, 48, 0.98)); border-top: 1px solid var(--line); }
+    .kicker { color: var(--pink); font-weight: 700; letter-spacing: 0.14em; font-size: 12px; text-transform: uppercase; margin-bottom: 8px; }
+    h1 { margin: 0; color: #fff; font-size: clamp(40px, 7vw, 76px); line-height: 1.03; letter-spacing: 0.01em; font-weight: 800; }
+    .tagline { color: var(--gold); font-size: clamp(19px, 2.6vw, 25px); margin: 12px 0 10px; font-weight: 600; }
+    .lead { max-width: 840px; font-size: 18px; color: #ece3cf; margin: 10px 0 18px; }
+    .badges { display: flex; flex-wrap: wrap; gap: 9px; }
+    .badge { padding: 6px 13px; border: 1px solid var(--line); border-radius: 999px; background: rgba(14, 22, 48, 0.8); font-size: 13px; color: var(--cream); }
+    section { margin: 58px 0; }
+    h2 { color: #fff; margin: 0 0 10px; font-size: clamp(25px, 3.5vw, 34px); letter-spacing: 0.01em; }
+    h2::before { content: ""; display: inline-block; width: 6px; height: 26px; border-radius: 3px; background: linear-gradient(180deg, var(--gold), var(--pink)); margin-right: 12px; vertical-align: -4px; }
+    h3 { color: #fff; margin: 0 0 8px; font-size: 18px; }
+    .sub { color: var(--muted); margin: 0 0 24px; max-width: 840px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { padding: 22px 22px 20px; background: rgba(23, 31, 71, 0.84); border: 1px solid var(--line); border-radius: 16px; position: relative; }
+    .card::after { content: ""; position: absolute; inset: 5px; border: 1px solid rgba(250, 214, 128, 0.10); border-radius: 12px; pointer-events: none; }
+    .card p { margin: 0; color: #ddd4c0; font-size: 15px; }
+    .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; margin-top: 24px; }
+    .shot { margin: 0; background: rgba(23, 31, 71, 0.78); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; }
+    .shot img { width: 100%; height: auto; display: block; }
+    .shot figcaption { padding: 12px 16px; color: var(--cream); font-size: 14px; }
+    .steps { counter-reset: s; display: grid; gap: 12px; }
+    .step { counter-increment: s; display: flex; gap: 16px; align-items: flex-start; background: rgba(23, 31, 71, 0.78); border: 1px solid var(--line); border-radius: 14px; padding: 16px 20px; }
+    .step::before { content: counter(s); flex: 0 0 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: var(--navy); background: var(--gold); margin-top: 2px; }
+    .step p { margin: 0; color: #e6ddca; }
+    .step strong { color: #fff; }
+    .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn { display: inline-block; padding: 11px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; font-size: 15px; }
+    .btn.gold { color: var(--navy); background: linear-gradient(180deg, #ffe5a3, var(--gold)); }
+    .btn.ghost { color: var(--cream); border: 1px solid var(--line); background: rgba(23, 31, 71, 0.85); }
+    footer.site { border-top: 1px solid var(--line); color: #bfb49a; padding: 26px 0 40px; font-size: 14px; }
+    html[lang="zh-CN"] .en { display: none !important; }
+    html:not([lang="zh-CN"]) .zh { display: none !important; }
+    @media (max-width: 860px) { .grid, .two { grid-template-columns: 1fr; } }
+    @media (max-width: 680px) { .shots { grid-template-columns: 1fr; } .hero-copy { padding: 24px 22px; } section { margin: 42px 0; } }
+  </style>
+</head>
+<body>
+  <header class="site">
+    <div class="wrap nav">
+      <a class="brand" href="#top"><span class="dot"></span>Tennis Duet</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#features"><span class="en">The Game</span><span class="zh">游戏特色</span></a>
+        <a href="#screenshots"><span class="en">Screenshots</span><span class="zh">截图</span></a>
+        <a href="#how-to-play"><span class="en">How to Play</span><span class="zh">玩法</span></a>
+        <a href="#game-center"><span class="en">Game Center</span><span class="zh">联机</span></a>
+        <a href="#support"><span class="en">Support</span><span class="zh">支持</span></a>
+        <a href="privacy.html"><span class="en">Privacy</span><span class="zh">隐私</span></a>
+        <button class="lang" type="button" id="langToggle">中文</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
+    <div class="hero">
+      <img src="assets/hero.jpg" alt="Tennis Duet main menu: Lily, Nikaido, Shinomiya and Nanami standing on a sakura tennis court" fetchpriority="high">
+      <div class="hero-copy">
+        <div class="en">
+          <div class="kicker">A Tactic Master production</div>
+          <h1>Tennis Duet</h1>
+          <p class="tagline">Doubles on court. A duet off it.</p>
+          <p class="lead">Drag once to draw the arc, time the swing, and watch your athletes move themselves. Lead a four-member university tennis club through seven-round seasons and a branching story — then meet one of its members at the piano for a four-lane duet.</p>
+        </div>
+        <div class="zh" lang="zh-CN">
+          <div class="kicker">Tactic Master 出品</div>
+          <h1>校园网球恋曲</h1>
+          <p class="tagline">场上双打弧线，场下钢琴二重奏。</p>
+          <p class="lead">一次拖动划出弧线，点按时机条挥拍，运动员自己跑动。带领四人大学网球社征战七轮联赛、走进分支剧情与全年龄恋爱路线，再与她到音乐室合奏一曲四轨钢琴二重奏。</p>
+        </div>
+        <div class="badges">
+          <span class="badge">iPhone &amp; iPad</span>
+          <span class="badge">iOS 17+</span>
+          <span class="badge"><span class="en">Landscape</span><span class="zh">横屏</span></span>
+          <span class="badge"><span class="en">Offline against AI</span><span class="zh">可离线游玩</span></span>
+          <span class="badge"><span class="en">English / 中文 UI</span><span class="zh">英文／中文界面</span></span>
+          <span class="badge"><span class="en">No ads · No in-app purchases</span><span class="zh">无广告 · 无内购</span></span>
+        </div>
+      </div>
+    </div>
+
+    <section id="features">
+      <div class="en"><h2>Every rally, every relationship, in your hands</h2><p class="sub">Tennis, club life, story and music share one club — what you build together on court and off court carries back onto the court.</p></div>
+      <div class="zh" lang="zh-CN"><h2>每一拍、每一段关系，都由你决定</h2><p class="sub">网球、社团经营、剧情与音乐共用同一个社团：球场内外建立的感情与默契，最终都会回到球场上。</p></div>
+      <div class="grid">
+        <article class="card">
+          <h3><span class="en">One-drag arcs &amp; timing</span><span class="zh">拖动弧线与时机挥拍</span></h3>
+          <p><span class="en">Place the landing point on the court and read the arc tube, landing ring and scatter disc. Release, then tap the sweeping timing bar for a PERFECT strike.</span><span class="zh">手指落点即是目标落点，观察弧管、落点圈和散射范围；松开后在时机条扫到金色甜点时轻触挥拍，打出 PERFECT。</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="en">Elemental rackets &amp; specials</span><span class="zh">元素球拍与必杀反制</span></h3>
+          <p><span class="en">Equip fire, wind or ice rackets to unleash Blaze Drive, Gale Kagura and Frost Bloom — with call-out banners, elemental trails and attribute counters.</span><span class="zh">装备炎、风、霜球拍，释放紅蓮烈火弾、疾風神楽与氷華雪月，配有专属横幅、元素球迹与属性克制反打。</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="en">Seven-round league &amp; seasons</span><span class="zh">七轮联赛与多赛季</span></h3>
+          <p><span class="en">Face eight rival schools across seven fixtures, climb the standings to defend the old court, then roll into the next season against sharper rivals.</span><span class="zh">在七轮循环赛中迎战八校强敌，保住旧球场；赛季结束后开启新赛季，对手也会更快更准。</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="en">A branching story &amp; romance</span><span class="zh">分支剧情与全年龄恋爱</span></h3>
+          <p><span class="en">Play the prologue, four main chapters, a summer side story and a finale. Choices shape presence, departure, repair and confession endings — and carry back to campus.</span><span class="zh">从序章、四章主线、夏日番外一路走到终章；选择决定在场、离开、修复与告白结局，并把结果带回通关后的校园日常。</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="en">Club bonds &amp; campus life</span><span class="zh">社团羁绊与校园日常</span></h3>
+          <p><span class="en">Walk the campus with the captain, train four distinct members, pick rackets, give gifts they actually like, and take them on dates or heart-to-heart talks.</span><span class="zh">操控社长漫步在 3D 校园中训练四名个性鲜明的队员、分配球拍、送上合心意的礼物，聊天、约会，化解不和与误会。</span></p>
+        </article>
+        <article class="card">
+          <h3><span class="en">Four-lane piano duets</span><span class="zh">四轨钢琴合奏</span></h3>
+          <p><span class="en">Play ten original songs on ten modelled stages while she dances on the beat deck. High duet ranks deepen your bond and help on court.</span><span class="zh">在十座专属舞台上与她合奏十首曲目，她在节拍舞台上随乐起舞；高评价能提升好感并反哺球场表现。</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="screenshots">
+      <div class="en"><h2>Screenshots</h2><p class="sub">Captured directly from the shipping iOS build: court tactics, club life, story illustrations and the duet stage.</p></div>
+      <div class="zh" lang="zh-CN"><h2>游戏截图</h2><p class="sub">全部取自当前 iOS 版本实机画面：球场战术、社团日常、剧情插画与合奏舞台。</p></div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/gallery/01-menu.jpg" alt="Main menu with the four club members standing live on the court" loading="lazy">
+          <figcaption><span class="en">Main menu — four members standing live on the sakura court.</span><span class="zh">主菜单 —— 四名队员站在樱花球场实景中。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/gallery/02-story.jpg" alt="Story scene of Lily holding a teddy bear in the club room" loading="lazy">
+          <figcaption><span class="en">Branching story — illustrated scenes with name tags and choices.</span><span class="zh">分支剧情 —— 带人物名牌与分支选择的精美插画。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/gallery/03-school.jpg" alt="The 3D campus club life and member bonds" loading="lazy">
+          <figcaption><span class="en">Campus &amp; bonds — walk the school, talk, train and grow closer.</span><span class="zh">校园与羁绊 —— 漫步校园、对话训练、拉近彼此距离。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/gallery/04-aim.jpg" alt="Tactical aiming view with arc tube, landing ring and scatter disc" loading="lazy">
+          <figcaption><span class="en">Tactical aim — arc tube, landing ring and risk coded at a glance.</span><span class="zh">战术瞄准 —— 弧管、落点圈与风险范围一目了然。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/gallery/05-special.jpg" alt="Elemental racket special call-out banner" loading="lazy">
+          <figcaption><span class="en">Racket specials — elemental shots and dramatic call-out banners.</span><span class="zh">球拍必杀 —— 元素特效与魄力十足的招式横幅。</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/gallery/06-duet.jpg" alt="Four-lane piano duet with a member dancing on stage" loading="lazy">
+          <figcaption><span class="en">Piano duets — ten songs, ten stages, four lanes of shared rhythm.</span><span class="zh">钢琴合奏 —— 十首曲目、十座舞台、四条轨道的共同节拍。</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="how-to-play">
+      <div class="en"><h2>How to play</h2><p class="sub">Pick up tennis in seconds; stay for the club, the story and the music.</p></div>
+      <div class="zh" lang="zh-CN"><h2>玩法上手</h2><p class="sub">几秒学会打球，留下的是社团、剧情与音乐。</p></div>
+      <div class="two">
+        <div class="steps">
+          <div class="step"><p><strong><span class="en">Aim and strike.</span><span class="zh">瞄准与挥拍。</span></strong> <span class="en">When your pair receives the ball, touch and drag so the landing ring sits where you want it on the opponent's court. Lift your finger, then tap once on the timing bar as the needle crosses the sweet spot. Athletes run on their own.</span><span class="zh">轮到你方接球时，按住并拖动让落点圈落到对方球场想要的位置；松开手指后，在时机条指针扫过甜点时轻点一次挥拍。运动员会自己跑动。</span></p></div>
+          <div class="step"><p><strong><span class="en">Jump straight in.</span><span class="zh">直接开打。</span></strong> <span class="en">From the main menu, choose Tennis for a free 2v2 exhibition, or Music for a free four-lane stage with any of the ten songs and a song preview on the picker.</span><span class="zh">在主菜单点网球模式即可直接开始 2v2 表演赛；点音乐模式可任选十首曲目之一进入自由舞台，选歌列表还支持点选试听。</span></p></div>
+        </div>
+        <div class="steps">
+          <div class="step"><p><strong><span class="en">Build the club.</span><span class="zh">经营社团。</span></strong> <span class="en">Start Story from the prologue. Finishing the prologue and Chapter 1 opens the free-roam campus: visit training, rackets, the music-room piano and the gym's league map.</span><span class="zh">从主菜单开始剧情游玩序章。通关序章与第一章后开放自由校园：可以去训练、球拍店、音乐室钢琴和体育馆联赛地图。</span></p></div>
+          <div class="step"><p><strong><span class="en">Language &amp; saves.</span><span class="zh">语言与存档。</span></strong> <span class="en">The game starts in English; switch to 中文 in the main-menu gear (Options) or pause menu. Progress autosaves, and Options offers five manual save slots.</span><span class="zh">游戏默认英文界面；在主菜单右侧齿轮（Options）或暂停菜单中可切换为中文。进度自动保存，Options 另提供五个手动存档位。</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="game-center">
+      <div class="en">
+        <h2>Compete offline, online, or side by side</h2>
+        <p class="sub">Everything against the AI works offline without an account. Optional Game Center sign-in unlocks two leaderboards, twelve achievements, and 1v1 matchmaking or friend invitations — each player commanding a doubles pair.</p>
+        <p class="sub">Prefer same-Wi-Fi play? Visit the campus office for LAN matches. Online and LAN matches use standard roster numbers and basic rackets so nobody can buy an edge, and they never write to your club's week calendar. There is no public chat.</p>
+      </div>
+      <div class="zh" lang="zh-CN">
+        <h2>单机、在线或当面较量</h2>
+        <p class="sub">所有对 AI 的比赛都能离线游玩、无需账号。登录 Game Center 可开启两项排行榜、十二项成就，以及一对一自动匹配和好友邀请——每位玩家各指挥一支双打组合。</p>
+        <p class="sub">想在同一 Wi-Fi 下对战？到校园的办公室站点即可局域网对战。联机赛统一使用名单原始数值与基础球拍，不应用养成、元素球拍或关系加成，也不推进社团周历。游戏内没有公开聊天。</p>
+      </div>
+    </section>
+
+    <section id="support">
+      <div class="en">
+        <h2>Support &amp; good to know</h2>
+        <div class="grid" style="margin-top:18px">
+          <article class="card"><h3>Story skips</h3><p>The Skip (跳过) button that passes story duets and matches is available in desktop builds only and stays hidden on iPhone and iPad.</p></article>
+          <article class="card"><h3>Cutscene gallery</h3><p>In the main-menu gallery, Prologue and Chapter 1 stills start unlocked. Later chapters' pictures appear greyed out until story progress reaches them.</p></article>
+          <article class="card"><h3>Subbing in club matches</h3><p>With four members in your club, both pairs play the whole match, so the set-break bench has nobody to substitute — manage running style and pep instead.</p></article>
+        </div>
+        <p class="sub" style="margin-top:22px">Need help or want to report a bug? Email <a href="mailto:chan.liu1983@gmail.com">chan.liu1983@gmail.com</a> or open a public issue. Please include your iPhone or iPad model, iOS version, game version, and what you expected versus what happened. Never include passwords or private account details.</p>
+      </div>
+      <div class="zh" lang="zh-CN">
+        <h2>支持与常见问题</h2>
+        <div class="grid" style="margin-top:18px">
+          <article class="card"><h3>关于「跳过」按钮</h3><p>直接通过剧情内合奏／比赛的「跳过」按钮只在桌面版本中提供，在 iPhone 和 iPad 上会保持隐藏。</p></article>
+          <article class="card"><h3>剧情相册</h3><p>主菜单相册中，序章与第一章插画默认可看；后续章节的插画会显示为灰色并带未解锁提示，随剧情推进自动解锁。</p></article>
+          <article class="card"><h3>社团赛换人</h3><p>社团只有四名队员时，两组双打就是全体阵容，盘间没有替补可换——可以调整跑动风格与鼓励队员。</p></article>
+        </div>
+        <p class="sub" style="margin-top:22px">需要帮助或反馈问题？请发邮件至 <a href="mailto:chan.liu1983@gmail.com">chan.liu1983@gmail.com</a>，或提交公开 issue。请附上 iPhone／iPad 型号、iOS 版本、游戏版本，以及你预期的现象和实际现象。切勿附上密码或私人账户信息。</p>
+      </div>
+      <div class="links">
+        <a class="btn gold" href="mailto:chan.liu1983@gmail.com">chan.liu1983@gmail.com</a>
+        <a class="btn ghost" href="https://github.com/chanliu1983/tennis-duet-site/issues/new">GitHub Issues · <span class="en">Report a problem</span><span class="zh">提交问题</span></a>
+        <a class="btn ghost" href="privacy.html"><span class="en">Privacy policy</span><span class="zh">隐私政策</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <p>Tennis Duet (<span lang="zh-CN">校园网球恋曲</span>) · A Tactic Master production · © 2026 Lei Liu. All rights reserved.</p>
+      <p><a href="privacy.html"><span class="en">Privacy policy</span><span class="zh">隐私政策</span></a> · <a href="https://github.com/chanliu1983/tennis-duet-site"><span class="en">Site repository &amp; issues</span><span class="zh">网站仓库与问题反馈</span></a></p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var btn = document.getElementById('langToggle');
+      function apply(lang) {
+        document.documentElement.lang = lang;
+        btn.textContent = lang === 'zh-CN' ? 'English' : '中文';
+        document.title = lang === 'zh-CN'
+          ? 'Tennis Duet（校园网球恋曲）— 场上双打弧线，场下钢琴二重奏'
+          : 'Tennis Duet — Doubles on court. A duet off it.';
+      }
+      var q = new URLSearchParams(location.search).get('lang');
+      var saved = null;
+      try { saved = localStorage.getItem('td-lang'); } catch (e) {}
+      apply(q === 'zh' || q === 'zh-CN' ? 'zh-CN' : (q === 'en' ? 'en' : (saved === 'zh-CN' ? 'zh-CN' : 'en')));
+      btn.addEventListener('click', function () {
+        var next = document.documentElement.lang === 'zh-CN' ? 'en' : 'zh-CN';
+        apply(next);
+        try { localStorage.setItem('td-lang', next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
